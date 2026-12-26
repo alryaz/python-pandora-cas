@@ -381,11 +381,11 @@ class CurrentState(_BaseGetDictArgs):
     can_glass_driver: bool | None = field_bool("CAN_driver_glass")
     can_glass_passenger: bool | None = field_bool("CAN_passenger_glass")
 
-    # Tire pressure
-    can_tpms_back_left: float | None = field_float("CAN_TMPS_forvard_left")
-    can_tpms_back_right: float | None = field_float("CAN_TMPS_forvard_right")
-    can_tpms_front_left: float | None = field_float("CAN_TMPS_back_left")
-    can_tpms_front_right: float | None = field_float("CAN_TMPS_back_right")
+    # Pandora spells the front axle "forvard" in the CAN payload.
+    can_tpms_back_left: float | None = field_float("CAN_TMPS_back_left")
+    can_tpms_back_right: float | None = field_float("CAN_TMPS_back_right")
+    can_tpms_front_left: float | None = field_float("CAN_TMPS_forvard_left")
+    can_tpms_front_right: float | None = field_float("CAN_TMPS_forvard_right")
     can_tpms_reserve: float | None = field_float("CAN_TMPS_reserve")
 
     # Climate handling
